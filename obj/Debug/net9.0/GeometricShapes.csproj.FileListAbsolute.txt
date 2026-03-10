@@ -1,0 +1,14 @@
+/Users/ookamibushi/Программирование/C#/GeometricShapes/bin/Debug/net9.0/GeometricShapes
+/Users/ookamibushi/Программирование/C#/GeometricShapes/bin/Debug/net9.0/GeometricShapes.deps.json
+/Users/ookamibushi/Программирование/C#/GeometricShapes/bin/Debug/net9.0/GeometricShapes.runtimeconfig.json
+/Users/ookamibushi/Программирование/C#/GeometricShapes/bin/Debug/net9.0/GeometricShapes.dll
+/Users/ookamibushi/Программирование/C#/GeometricShapes/bin/Debug/net9.0/GeometricShapes.pdb
+/Users/ookamibushi/Программирование/C#/GeometricShapes/obj/Debug/net9.0/GeometricShapes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ookamibushi/Программирование/C#/GeometricShapes/obj/Debug/net9.0/GeometricShapes.AssemblyInfoInputs.cache
+/Users/ookamibushi/Программирование/C#/GeometricShapes/obj/Debug/net9.0/GeometricShapes.AssemblyInfo.cs
+/Users/ookamibushi/Программирование/C#/GeometricShapes/obj/Debug/net9.0/GeometricShapes.csproj.CoreCompileInputs.cache
+/Users/ookamibushi/Программирование/C#/GeometricShapes/obj/Debug/net9.0/GeometricShapes.dll
+/Users/ookamibushi/Программирование/C#/GeometricShapes/obj/Debug/net9.0/refint/GeometricShapes.dll
+/Users/ookamibushi/Программирование/C#/GeometricShapes/obj/Debug/net9.0/GeometricShapes.pdb
+/Users/ookamibushi/Программирование/C#/GeometricShapes/obj/Debug/net9.0/GeometricShapes.genruntimeconfig.cache
+/Users/ookamibushi/Программирование/C#/GeometricShapes/obj/Debug/net9.0/ref/GeometricShapes.dll
